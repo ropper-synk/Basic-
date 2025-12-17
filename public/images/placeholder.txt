@@ -1,0 +1,15 @@
+# Image Placeholders
+
+Please add the following images to this directory:
+
+- a.png (main logo)
+- a_1.png (192x192 icon)
+- a_2.png (Apple touch icon)
+- a_3.png (32x32 favicon)
+- header-01.jpg (header background)
+- 8-x-12-copy.jpg (award image)
+- New-Doc-1_1.jpg (village map)
+- d.png (actor photo)
+
+These images are referenced in the React components and should be placed in the public/images/ directory.
+
